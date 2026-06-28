@@ -1,0 +1,36 @@
+.page-hero {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+}
+
+.examples-section {
+  padding: clamp(3rem, 7vw, 5rem) 0;
+}
+
+.examples-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .examples-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .examples-grid {
+    grid-template-columns: 1fr;
+  }
+}

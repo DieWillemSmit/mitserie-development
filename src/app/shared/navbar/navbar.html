@@ -1,0 +1,25 @@
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+  <nav class="container nav" aria-label="Main navigation">
+    <a class="brand" routerLink="/" aria-label="Mitserie Development home">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/Logo.png" alt="" />
+      </span>
+      <span>Mitserie Development</span>
+    </a>
+
+    <div class="nav-links">
+      @for (item of navItems; track item.label) {
+        <a
+          [routerLink]="item.path"
+          [fragment]="item.fragment"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: item.path === '/' }"
+        >
+          {{ item.label }}
+        </a>
+      }
+    </div>
+  </nav>
+</header>

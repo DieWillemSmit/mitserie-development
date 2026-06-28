@@ -1,0 +1,60 @@
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="section-heading">
+      <p class="eyebrow">Professional web development</p>
+      <h1>Modern websites built for your business</h1>
+      <p>
+        Mitserie Development creates fast, responsive and professional websites for individuals,
+        small businesses and growing teams.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-primary" routerLink="/examples">View Our Work</a>
+        <a class="button button-secondary" routerLink="/contact">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="hero-panel" aria-label="Website quality highlights">
+      <div>
+        <span>Fast</span>
+        <strong>Optimized pages</strong>
+      </div>
+      <div>
+        <span>Responsive</span>
+        <strong>Desktop and mobile</strong>
+      </div>
+      <div>
+        <span>Professional</span>
+        <strong>Built with care</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-heading">
+      <h2 id="services-title">Websites and web tools for real business needs</h2>
+      <p>
+        Start with a focused website, expand with richer features, or keep an existing site
+        healthy with practical maintenance.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      @for (service of services; track service.title) {
+        <app-service-card [service]="service" />
+      }
+    </div>
+  </div>
+</section>
+
+<section class="contact-band" aria-labelledby="contact-title">
+  <div class="container contact-inner">
+    <div>
+      <h2 id="contact-title">Ready to plan a website?</h2>
+      <p>Share a few details and we will help shape a practical next step.</p>
+    </div>
+    <a class="button button-primary" routerLink="/contact">Contact Us</a>
+  </div>
+</section>

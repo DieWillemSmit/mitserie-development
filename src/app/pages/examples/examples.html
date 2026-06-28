@@ -1,0 +1,20 @@
+<section class="page-hero">
+  <div class="container section-heading">
+    <h1>Example website concepts</h1>
+    <p>
+      These placeholders show the kinds of websites Mitserie Development can build.
+      Real project previews can be added here as the portfolio grows.
+    </p>
+  </div>
+</section>
+
+<section class="examples-section" aria-labelledby="examples-title">
+  <div class="container">
+    <h2 id="examples-title" class="visually-hidden">Website examples</h2>
+    <div class="examples-grid">
+      @for (project of projects; track project.name) {
+        <app-project-card [project]="project" />
+      }
+    </div>
+  </div>
+</section>
